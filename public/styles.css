@@ -1,0 +1,5 @@
+body { background: linear-gradient(180deg,#f8fafc,#ffffff); }
+.navbar-brand img { filter: drop-shadow(0 1px 2px rgba(0,0,0,0.15)); }
+.info-box { background:#f7fbff; border:1px solid #e6f0ff; padding:10px; border-radius:6px; }
+.card-title { color:#0d6efd; }
+pre { white-space:pre-wrap; word-break:break-word; }
